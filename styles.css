@@ -520,6 +520,11 @@ body {
   font-weight: 700;
 }
 
+.project-logo {
+  object-fit: contain;
+  background: transparent;
+}
+
 .project-content {
   padding: 28px;
 }
