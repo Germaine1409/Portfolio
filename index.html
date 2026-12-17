@@ -12,6 +12,7 @@
   <title>Germaine Reed | Software Developer</title>
 
   <link rel="stylesheet" href="styles.css" />
+  <script src="nav.js" defer></script>
 </head>
 
 <body>
@@ -19,15 +20,18 @@
     <nav class="navbar">
       <a href="#home" class="logo">Germaine<span>.</span></a>
 
-      <div class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+      <div class="nav-links" id="primary-navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        <a href="https://docs.google.com/document/d/1s9D-IVUUj4Km1tRVFkJXxCSjAwDQe6XLQhmG7d-Y_sk/edit?usp=sharing"
+          class="nav-resume" target="_blank">Resume</a>
       </div>
-
-      <a href="https://docs.google.com/document/d/1s9D-IVUUj4Km1tRVFkJXxCSjAwDQe6XLQhmG7d-Y_sk/edit?usp=sharing"
-        class="nav-resume" target="_blank">Resume</a>
     </nav>
   </header>
 
